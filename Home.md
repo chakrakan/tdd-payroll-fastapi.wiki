@@ -1,6 +1,6 @@
 # Welcome to the tdd-payroll-fastapi wiki!
 
-
+From Wave, "This challenge will help us understand your core strengths as well as your thought process and allow us to streamline the interview accordingly. We are looking to see what you would consider production level code, so please reflect the practices that you believe are important to serve this purpose. Specifically, we are looking for simple, structured code with a clear separation of concerns."
 
 ## Design Decisions/Assumptions
 
