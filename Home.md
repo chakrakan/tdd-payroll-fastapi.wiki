@@ -10,7 +10,7 @@ A look at [Engineering @ Wave](https://www.beforeyouapply.com/team/engineering-a
 
 ### Why FastAPI?
 
-FastAPI claims to be a high performance test-driven web-framework to rapidly develop production-ready code by taking the best features from Flask/Django, mixing it with pythonic `async await`, and providing [numerous niceties](https://fastapi.tiangolo.com/features/#features) along the way. I took some time to look [into these performance claims](https://github.com/tiangolo/fastapi/issues/1664#issuecomment-653580642), and though it seems that the framework falls behind in certain situations when compared to stuff like node/go, it still seems to be the fastest Python web-framework. Plus, given my design and the challenge prompt relies on DB and i/o operations at scale (which this framework shines in), I've committed to using it for this challenge!
+FastAPI claims to be a high performance test-driven web-framework to rapidly develop production-ready code by taking the best features from Flask/Django, mixing it with pythonic `async await`, and providing [numerous niceties](https://fastapi.tiangolo.com/features/#features) along the way. I took some time to look [into these performance claims](https://github.com/tiangolo/fastapi/issues/1664#issuecomment-653580642), and though it seems that the framework falls behind in certain situations when compared to stuff like node/go, it still seems to be the [fastest Python web-framework](https://ahmed-nafies.medium.com/why-did-we-choose-fast-api-over-flask-and-django-for-our-restful-micro-services-77589534c036). Plus, given my design and the challenge prompt relies on DB and i/o operations at scale (which this framework shines in), I've committed to using it for this challenge!
 
 # Scaling Assumptions
 
