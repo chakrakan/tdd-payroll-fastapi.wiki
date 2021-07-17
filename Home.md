@@ -48,6 +48,7 @@ Dask helps us solve numerous things in one go, but most notably, it enables us t
 - Leverage modern Python features (3.9+) such as asyncio, type declarations
 - Dockerized API and DB for multiple environments
 - CI/CD via Github Workflows which builds, tests, and deploys our docker images
+- https://github.com/aws-samples/csv-to-dynamodb/blob/master/CloudFormation/CSVToDynamo.template
 
 
 ### Compromises
