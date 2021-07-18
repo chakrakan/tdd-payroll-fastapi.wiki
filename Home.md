@@ -64,10 +64,14 @@ Dask helps us solve numerous things in one go, but most notably, it enables us t
 
 #### Python
 
+- https://fastapi.tiangolo.com/
+- https://tortoise-orm.readthedocs.io/en/latest/getting_started.html
+- https://blog.miguelgrinberg.com/post/ignore-all-web-performance-benchmarks-including-this-one
 - https://github.com/pyenv/pyenv/blob/master/COMMANDS.md
 - https://medium.com/analytics-vidhya/optimized-ways-to-read-large-csvs-in-python-ab2b36a7914e
 - https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Deployment
 - https://florimond.dev/en/posts/2019/08/introduction-to-asgi-async-python-web/
+- https://stackoverflow.com/questions/67599119/fastapi-asynchronous-background-tasks-blocks-other-requests
 
 #### Miscellaneous
 
