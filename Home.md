@@ -76,6 +76,7 @@ Dask helps us solve numerous things in one go, but most notably, it enables us t
 - https://towardsdatascience.com/%EF%B8%8F-load-the-same-csv-file-10x-times-faster-and-with-10x-less-memory-%EF%B8%8F-e93b485086c7
 - https://stackoverflow.com/questions/62044541/change-pytest-working-directory-to-test-case-directory
 - https://github.com/ahupp/python-magic
+- https://towardsdatascience.com/writing-better-code-through-testing-f3150abec6ca
 
 #### Miscellaneous
 
