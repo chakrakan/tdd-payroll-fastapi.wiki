@@ -35,10 +35,6 @@ While I love the iterative approach towards scalability as necessary @ Wave, I w
 
 Dask helps us solve numerous things in one go, but most notably, it enables us to bulk process multiple CSVs in parallel, specifically with tight memory constraints. This reduces the acts of path globbing for multiple, size-varying time-reports, chunking, concatenating, processing etc. to a one line function without us manually doing any of these things separately since the `read_csv` function does all of this internally. **It is clear that this is overkill for this simple project**, however, I'm leveraging this to read the CSV file into a Dask dataframe which is a wrapper for the ubiquitous Pandas Dataframe, in order to perform logical operations and generate the JSON response and pretty much play around and learn another tool for fun!
 
-### Setup Instructions
-
-### Testing
-
 ### Production Considerations
 
 - Leverage Pipenv for managing and separating dev/prod dependecies akin to a Rust `cargo.toml` setup
@@ -49,15 +45,6 @@ Dask helps us solve numerous things in one go, but most notably, it enables us t
 - Dockerized API and DB for multiple environments
 - CI/CD via Github Workflows which builds, tests, and deploys our docker images
 - https://github.com/aws-samples/csv-to-dynamodb/blob/master/CloudFormation/CSVToDynamo.template
-
-
-### Compromises
-
-
-2. Answers to the following questions:
-   - How did you test that your implementation was correct?
-   - If this application was destined for a production environment, what would you add or change?
-   - What compromises did you have to make as a result of the time constraints of this challenge?
 
 
 ### Resources referred to
