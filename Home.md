@@ -33,7 +33,7 @@ While I love the iterative approach towards scalability as necessary @ Wave, I w
 
 ### Solving for Scale 
 
-Dask helps us solve numerous things in one go, but most notably, it enables us to bulk process multiple CSVs in parallel, specifically with tight memory constraints. This reduces the acts of path globbing for multiple, size-varying time-reports, chunking, concatenating, processing etc. to a one line function without us manually doing any of these things separately since the `read_csv` function does all of this internally. **It is clear that this is overkill for this simple project**, however, I'm leveraging this to read the CSV file into a Dask dataframe which is a wrapper for the ubiquitous Pandas Dataframe, in order to perform logical operations and generate the JSON response and pretty much play around and learn another tool for fun!
+Dask helps us solve numerous things in one go, but most notably, it enables us to bulk process multiple CSVs in parallel, specifically with tight memory constraints. This reduces the acts of path globbing for multiple, size-varying time-reports, chunking, concatenating, processing etc. to a one line function without us manually doing any of these things separately since the `read_csv` function does all of this internally. **It is clear that this is overkill for this simple project**, thus, I'm not leveraging any extra packages for this assignment than necessary. Dask dataframe is a wrapper for the ubiquitous Pandas Dataframe, so it would really help out in order to perform logical operations and generate the JSON response and pretty much play around with it in memory as opposed to the current solution which offloads the computations/checks to PostgreSQL.
 
 ### Production Considerations
 
